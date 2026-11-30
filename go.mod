@@ -10,7 +10,7 @@ require (
 	github.com/argoproj/argo-cd/v3 v3.5.6
 	github.com/argoproj/pkg/v2 v2.0.1
 	github.com/cristalhq/jwt/v5 v5.4.0
-	github.com/elliotchance/pie/v2 v2.9.1
+	github.com/elliotchance/pie/v2 v2.9.3
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
 	github.com/hashicorp/terraform-plugin-framework-validators v0.19.0
 	github.com/hashicorp/terraform-plugin-go v0.31.0
