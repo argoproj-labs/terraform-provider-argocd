@@ -68,10 +68,16 @@ var argocdInternalKeys = map[string]bool{
 	// Set by the API server on every refresh request (UI "Refresh",
 	// `argocd app get --refresh`) and removed by the application controller.
 	"argocd.argoproj.io/refresh": true,
+	// Set together with the refresh annotation since Argo CD 3.6 to identify a
+	// specific refresh request; removed together with it.
+	"argocd.argoproj.io/refresh-timestamp": true,
 	// Set together with the refresh annotation since Argo CD 3.x, but only
 	// removed by the source hydrator. It therefore stays on every Application
 	// that does not use spec.sourceHydrator (or when the hydrator is disabled).
 	"argocd.argoproj.io/hydrate": true,
+	// Set together with the hydrate annotation since Argo CD 3.6 and, like it,
+	// only removed by the source hydrator.
+	"argocd.argoproj.io/hydrate-timestamp": true,
 }
 
 func metadataIsInternalKey(annotationKey string) bool {
